@@ -1,14 +1,14 @@
 name: microsoft365
 repo: https://github.com/fabiomotta0311/hermes-microsoft365-plugin
-sha: 4fdc64c02c92e155df570c030f6d3c53d5361e23
+sha: 702a2e8987aceb85d8fd309b7e635f52fcb1775a
 description: Pre-release Microsoft 365 Graph tools for Outlook, SharePoint, OneDrive, Calendar, Teams, To Do, and Planner.
 maintainer: Fabio Motta
 tier: community
 category: platform
-requires_hermes: ">=0.21.3,<0.22"
+requires_hermes: ">=0.21.3,<1.2"
 subdir: microsoft365
 docs_url: https://github.com/fabiomotta0311/hermes-microsoft365-plugin#readme
-version: "0.1.0a4"
+version: "0.1.0a7"
 platforms: []
 capabilities:
   provides_tools:
